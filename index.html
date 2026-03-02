@@ -1,14 +1,80 @@
-<!doctype html>
-<html lang="en">
+
+<!DOCTYPE html>
+<html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>환경측정기기 형식승인 및 정도검사제도</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <header>
+        <nav class="navbar">
+            <div class="navbar-logo">
+                <a href="#">환경측정기기 정보</a>
+            </div>
+            <ul class="navbar-menu">
+                <li><a href="#introduction">소개</a></li>
+                <li><a href="#qna">자주 묻는 질문</a></li>
+            </ul>
+            <button class="navbar-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h1>환경측정기기<br>형식승인 및 정도검사제도</h1>
+            <p>정확하고 신뢰성 있는 환경 측정을 위한 첫걸음</p>
+        </section>
+
+        <section id="introduction">
+            <h2>제도 소개</h2>
+            <p>환경측정기기 형식승인 및 정도검사제도는 환경 분야의 측정 및 분석 결과에 대한 정확성과 통일성을 유지하기 위해 도입된 제도입니다. 이 제도는 환경오염물질 배출 농도 등을 측정하는 기기의 제작, 수입, 사용 등 전 과정에 걸쳐 정확도와 신뢰도를 확보하는 것을 목표로 합니다.</p>
+            <p><strong>형식승인</strong>은 환경측정기기를 제작하거나 수입하려는 자가 해당 기기의 구조, 성능 등이 관련 기준에 적합한지 여부에 대해 국립환경과학원의 승인을 받는 절차입니다. <strong>정도검사</strong>는 형식승인을 받은 환경측정기기가 사용 중에 정확도를 유지하는지 정기적으로 확인하는 검사입니다.</p>
+        </section>
+
+        <section id="qna">
+            <h2>자주 묻는 질문 (Q&A)</h2>
+            <div class="qna-container">
+                <div class="qna-item">
+                    <button class="qna-question">
+                        <span>Q. 형식승인 대상 측정기기는 어떤 것들이 있나요?</span>
+                        <span class="qna-icon">+</span>
+                    </button>
+                    <div class="qna-answer">
+                        <p>A. 대기오염물질 측정기기, 수질오염물질 측정기기, 소음·진동 측정기기 등 「환경분야 시험·검사 등에 관한 법률」 시행령 별표 1에 규정된 측정기기가 해당됩니다.</p>
+                    </div>
+                </div>
+                <div class="qna-item">
+                    <button class="qna-question">
+                        <span>Q. 정도검사는 얼마나 자주 받아야 하나요?</span>
+                        <span class="qna-icon">+</span>
+                    </button>
+                    <div class="qna-answer">
+                        <p>A. 측정기기의 종류 및 특성에 따라 다르지만, 일반적으로 1년 주기로 정기검사를 받아야 합니다. 또한, 수리 또는 주요 부품 교체 시에는 수시검사를 받아야 합니다.</p>
+                    </div>
+                </div>
+                <div class="qna-item">
+                    <button class="qna-question">
+                        <span>Q. 형식승인이나 정도검사를 받지 않으면 어떻게 되나요?</span>
+                        <span class="qna-icon">+</span>
+                    </button>
+                    <div class="qna-answer">
+                        <p>A. 형식승인을 받지 않은 측정기기를 제작·수입하거나, 정도검사를 받지 않은 측정기기를 사용하는 경우 과태료가 부과될 수 있으며, 해당 측정기기로 측정한 데이터는 공식적인 효력을 인정받기 어렵습니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 환경측정기기 정보. All rights reserved.</p>
+    </footer>
+
+    <script src="main.js"></script>
 </body>
 </html>
